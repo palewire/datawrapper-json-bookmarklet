@@ -14,12 +14,13 @@ html_theme = "palewire"
 pygments_style = "sphinx"
 
 html_sidebars: dict[Any, Any] = {}
+html_baseurl = "https://palewi.re/docs/datawrapper-json-bookmarklet/"
 html_theme_options: dict[Any, Any] = {
-    "canonical_url": "https://palewi.re/docs/first-llm-classifier/",
     "nosidebar": True,
 }
 
 extensions = [
+    "palewire",
     "myst_parser",
 ]
 
